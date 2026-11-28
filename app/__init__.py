@@ -18,8 +18,10 @@ def create_app(config_name="development"):
     from .routes import main_bp
     from .auth import auth_bp
     from .admin import admin_bp
+    from .tasks import tasks_bp
     app.register_blueprint(main_bp)
     app.register_blueprint(auth_bp)
     app.register_blueprint(admin_bp)
+    app.register_blueprint(tasks_bp)
 
     return app
